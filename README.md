@@ -1,6 +1,6 @@
 # demo-socialITCA
 
-This is a demonstration repository for the Social ITCA project.
+This repository is part of the ITCA project.
 
 ## Status
-Repository initialized and ready for development.
+Repository initialized.
